@@ -1,9 +1,10 @@
-import Navbar from "../../components/Navbar/Navbar";
+import Footer from "../../components/Footer/Footer";
+import MyNavbar from "../../components/Navbar/MyNavbar";
 
 const About = () => {
   return (
     <div>
-        <Navbar/>
+      <MyNavbar />
       <h1>About PeTIK Blog</h1>
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur
@@ -17,6 +18,7 @@ const About = () => {
         voluptates deserunt! Esse ipsum nam cum doloremque deserunt rerum
         expedita. Aperiam, quasi?
       </p>
+      <Footer />
     </div>
   );
 };
