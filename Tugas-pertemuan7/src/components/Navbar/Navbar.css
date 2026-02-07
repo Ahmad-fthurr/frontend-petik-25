@@ -1,0 +1,82 @@
+img{
+    width: 80px;
+}
+.bungkus {
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004d99; 
+    box-shadow: 0 10px 9px  rgba(0, 0, 0, 0.1);
+    padding: 10px 35px;
+
+}
+.judul{
+    color: #ffffff;
+    margin-left: 11px;
+    font-size: 21px;
+    font-weight:inherit;
+    margin-top: 24px;
+    font-weight: bold;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    gap: 630px;
+}
+.awal{
+ display: flex;
+
+}
+
+.navbar ul {
+    list-style: none; 
+    display: flex; 
+}
+
+.navbar ul li {
+    margin-left: 20px; 
+    margin-top: 15px;
+
+}
+
+.navbar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-size: 1em;
+    transition: background-color 0.3s; 
+    border-radius: 4px;
+}
+
+.navbar ul li a:hover {
+    background-color: #0066cc; 
+}
+/*  =========================== */
+
+
+/*  Mobile */
+@media (max-width: 414px) {
+    .navbar {
+        flex-direction: column; /* Logo di atas, menu di bawah */
+        gap: 10px;
+    }
+    
+    .judul {
+        font-size: 17px;
+    }
+  img{
+    width: 70px;
+  }
+    .navbar ul li a {
+        font-size: 1rem;
+        padding: 5px;
+        /* margin-left: 10px; */
+    }
+    header{
+        display: none;
+    }
+    
+}
