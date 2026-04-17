@@ -18,6 +18,10 @@ import AddPesanan from "./pages/Pesanan/AddPesanan";
 import EditPesanan from "./pages/Pesanan/EditPesanan";
 import AddUser from "./pages/Users/AddUser";
 import Login from "./pages/Login/Login";
+import LandingPage from "./pages/LandingPage/LandingPage";
+import Checkout from "./pages/Checkout/Checkout";
+import LandingPageBelajar from "./pages/LandingPageBelajar/LandingPageBelajar";
+import CheckoutBelajar from "./pages/CheckoutBelajar/CheckoutBelajar";
 
 //  function versi terbaru
 function App() {
@@ -29,7 +33,10 @@ function App() {
   return (
     <>
       <Routes>
-        <Route path="/" element={<h1>Hello word</h1>} />
+        <Route path="/" element={<LandingPageBelajar />} />
+        <Route path="/checkout/:uuid" element={<CheckoutBelajar />} />
+        {/* <Route path="/checkout" element={<Checkout />} /> */}
+        {/* <Route path="/" element={<LandingPage />} /> */}
         <Route path="/login" element={<Login />} />
 
         <Route path="/dashboard" element={<DashboardLayout />}>
