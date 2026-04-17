@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Navigate, NavLink, useNavigate } from "react-router-dom";
 import axios from "axios";
 import { jwtDecode } from "jwt-decode";
+import { GoogleLogin } from "@react-oauth/google";
 
 const Login = () => {
   const navigate = useNavigate();
@@ -48,6 +49,40 @@ const Login = () => {
       }
     }
   }, []);
+
+  const handleGoogleSuccess = async (credentialResponse) => {
+    try {
+      const decode = jwtDecode(credentialResponse.credential);
+      console.log("Login google Berhasil: ", decode);
+
+      const response = await axios.post(
+        `${import.meta.env.VITE_API_URL}/login/google`,
+        {
+          token: credentialResponse.credential,
+        },
+      );
+      const token = response.data.token;
+      const decoded = jwtDecode(token);
+      // console.log(decoded);
+
+      localStorage.setItem("token", token);
+      localStorage.setItem("loginType", "google");
+
+      if (decoded.role === "pelanggan") {
+        navigate("/");
+      } else {
+        navigate("/dashboard");
+      }
+      // console.log(response);
+    } catch (error) {
+      console.log(error.response);
+    }
+  };
+
+  const handleGoogleError = async () => {
+    console.log("Login google Gagal");
+  };
+
   return (
     <div className="login-page">
       <div className="login-card">
@@ -87,6 +122,12 @@ const Login = () => {
         <button type="submit" className="btn-login">
           Masuk
         </button>
+        <div>
+          <GoogleLogin
+            onSuccess={handleGoogleSuccess}
+            onError={handleGoogleError}
+          />
+        </div>
       </form>
     </div>
   );
