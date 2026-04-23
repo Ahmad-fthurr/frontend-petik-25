@@ -1,0 +1,74 @@
+{
+  "doas": [
+    {
+      "id": 1,
+      "doa": "Doa Makan",
+      "ayat": "اللَّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+      "latin": "Allahumma baarik lanaa fiimaa rozaqtanaa wa qinaa 'adzaa bannar",
+      "artinya": "Ya Allah, berkahilah kami dalam rezeki yang telah Engkau berikan kepada kami dan peliharalah kami dari siksa api neraka."
+    },
+    {
+      "doa": "Doa Masuk Wc",
+      "ayat": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+      "latin": "Allahumma inni a'udzu bika minal khubutsi wal khabaits",
+      "artinya": "Ya Allah, aku berlindung kepada-Mu dari godaan setan laki-laki dan setan perempuan",
+      "id": 2
+    },
+    {
+      "doa": "Doa Tidur",
+      "ayat": "بِاسْمِكَ اللّٰهُمَّ أَحْيَا وَبِاسْمِكَ أَمُوْتُ",
+      "latin": "Bismika allahumma ahyaa wa bismika amuut",
+      "artinya": "Dengan nama-Mu ya Allah, aku hidup dan dengan nama-Mu aku mati",
+      "id": 3
+    },
+    {
+      "doa": "Doa Bangun Tidur",
+      "ayat": "الْحَمْدُ لِلَّهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ",
+      "latin": "Alhamdullillahilladzi ahyaanaa ba'da maa amaatanaa wa ilaihin nusyuur) ",
+      "artinya": "Segala puji bagi Allah yang menghidupkan kami kembali setelah mematikan kami, dan kepada-Nya kami dibangkitkan",
+      "id": 4
+    },
+    {
+      "doa": "Doa Keluar Rumah",
+      "ayat": "بِسْمِ اللهِ تَوَكَّلْتُ عَلَى اللهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+      "latin": " Bismillâhi tawakkaltu 'alallâhi wa lâ ḫaula wa lâ quwwata illâ billâh(i)",
+      "artinya": "Dengan nama Allah, aku bertawakal kepada Allah. Tidak ada daya dan kekuatan kecuali dengan (pertolongan) Allah",
+      "id": 5
+    },
+    {
+      "doa": "Doa Belajar",
+      "ayat": "يَارَبِّ زِدْنِىْ عِلْمًا وَارْزُقْنِىْ فَهْمًا",
+      "latin": "Yaa robbi zidnii 'ilman warzuqnii fahmaa",
+      "artinya": "Ya Allah, tambahkanlah aku ilmu dan berikanlah aku rizqi akan kepahaman",
+      "id": 6
+    },
+    {
+      "doa": "Doa Sesudah belajar",
+      "ayat": "اَللّٰهُمَّ اِنِّى اِسْتَوْدِعُكَ مَاعَلَّمْتَنِيْهِ فَارْدُدْهُ اِلَىَّ عِنْدَ حَاجَتِىْ وَلاَ تَنْسَنِيْهِ يَارَبَّ الْعَالَمِيْنَ",
+      "latin": "Allaahumma innii astaudi'uka maa 'allamtaniihi fardud-hu ilayya 'inda haajatii wa laa tansaniihi yaa robbal 'alamiin",
+      "artinya": "Ya Allah, sesungguhnya aku menitipkan kepada Engkau ilmu-ilmu yang telah Engkau ajarkan kepadaku, dan kembalikanlah kepadaku sewaktu aku butuh kembali dan janganlah Engkau lupakan aku kepada ilmu itu wahai Tuhan seru sekalian alam",
+      "id": 7
+    },
+    {
+      "doa": "Doa Setelah Azan",
+      "ayat": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِى وَعَدْتَهُ",
+      "latin": "Alloohumma robba haadzihid da’watit taammah washsholaatil qoo-imah. Aati Muhammadanil wasiilata wal fadliilah. Wab’atshu maqooman mahmuudanil ladzii wa ‘adtah",
+      "artinya": "Ya Allah, Tuhan panggilan yang sempurna dan shalat yang akan didirikan ini. Berikanlah wasilah dan keutamaan kepada Muhammad. Bangkitkanlah dia pada kedudukan yang terpuji seperti yang Engkau janjikan kepadanya",
+      "id": 8
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "ahmad",
+      "password": "ahmad123",
+      "role": "user"
+    }
+  ]
+}

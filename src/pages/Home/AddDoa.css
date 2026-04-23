@@ -1,0 +1,86 @@
+.add-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.form-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+  color: white;
+}
+
+.form-card h2 {
+  margin-bottom: 30px;
+  color: #00d2ff;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.input-group input,
+.input-group textarea {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 12px;
+  color: white;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #00d2ff;
+}
+
+.input-group textarea {
+  height: 100px;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 15px;
+  background: #00d2ff;
+  border: none;
+  border-radius: 10px;
+  color: #0f172a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background: #008cc8;
+  transform: scale(1.02);
+}
+
+.arrow {
+  cursor: pointer;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1); 
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  margin-bottom: 20px; 
+}
+
+.arrow:hover {
+  background: rgba(0, 210, 255, 0.2); 
+  border-color: #00d2ff; 
+  transform: translateX(-5px); 
+}

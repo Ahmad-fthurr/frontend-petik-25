@@ -1,33 +1,29 @@
-html,
-body {
+
+html, body {
   height: 100%;
   margin: 0;
+  font-family: 'Inter', sans-serif;
 }
 
 .dashboard-layout {
   display: flex;
   height: 100vh;
-  background-color: #f4f4f4;
+  width: 100vw;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
   overflow: hidden;
 }
 
 .dashboard-main {
   flex: 1;
   display: flex;
+  flex-direction: column; 
+  height: 100vh;
   overflow: hidden;
 }
 
 .dashboard-content {
   flex: 1;
-  padding: 160px;
+  padding: 30px;
   overflow-y: auto;
-  overflow-x: hidden;
-}
-
-/* Desktop */
-
-@media (min-width: 768px) {
-  .dashboard-content {
-    padding: 24px;
-  }
+  color: white;
 }

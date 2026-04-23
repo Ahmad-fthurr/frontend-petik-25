@@ -1,12 +1,21 @@
+/* Sidebar.css */
 .sidebar-content {
-  padding: 20px 0;
+  width: 260px;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.05); /* Transparan */
+  backdrop-filter: blur(15px); /* Efek blur kaca */
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px 0;
 }
 
 .logo-section {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 0 20px 30px 20px;
+  padding: 0 30px 40px 30px;
+}
+
+.logo-section span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00d2ff; /* Warna aksen cyan */
 }
 
 .sidebar-content ul {
@@ -18,16 +27,17 @@
   display: block;
   padding: 12px 20px;
   text-decoration: none;
-  color: #0076a9; 
+  color: #94a3b8; 
   font-weight: 500;
   border-radius: 12px;
-  margin-bottom: 5px;
-  transition: 0.3s;
+  margin-bottom: 8px;
+  transition: 0.3s ease;
 }
 
-
+.sidebar-content a:hover, 
 .sidebar-content a.active {
-  background-color: #008cc8;
-  color: white !important;
+  background-color: rgba(0, 208, 255, 0.795);
+  color: rgb(255, 255, 255) !important;
+  font-weight: bold;
+  transform: translateX(5px);
 }
-

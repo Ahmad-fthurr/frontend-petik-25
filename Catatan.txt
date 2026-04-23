@@ -1,0 +1,10 @@
+1. npx json-server --watch db.json --port 5000 
+ini adalah Backend Database sementara jadi 
+kalo mau make API ini harus hidupin dulu server nya di terminal
+
+2. http://localhost:5000/users
+untuk melihat user role nya 
+
+3. http://localhost:5000/doas 
+untuk melihat isi doa nya 
+
